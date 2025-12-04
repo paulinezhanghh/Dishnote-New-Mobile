@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ff6b6b" rx="100"/>
+  <path d="M256 100C170 100 100 170 100 256s70 156 156 156 156-70 156-156S342 100 256 100z" fill="#fff"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="200" fill="#ff6b6b">D</text>
+</svg>
