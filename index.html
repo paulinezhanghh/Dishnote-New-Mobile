@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dishnote</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<style>
+  body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+  .iphone-frame {
+    position: relative;
+    width: 375px;
+    height: 812px;
+    border: 14px solid #111;
+    border-radius: 60px;
+    box-shadow: 0 0 0 2px #666, 0 10px 40px rgba(0,0,0,0.3);
+    overflow: hidden;
+    /* This contains position:fixed elements */
+    transform: translate3d(0,0,0);
+  }
+  .iphone-frame::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 28px;
+    background-color: #111;
+    border-radius: 0 0 18px 18px;
+    z-index: 1000;
+  }
+  #root {
+    width: 100%;
+    height: 100%;
+    border-radius: 46px; /* Match outer radius minus border width */
+    overflow: hidden;
+  }
+  .main-content {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE 10+ */
+  }
+  .main-content::-webkit-scrollbar {
+    display: none; /* Chrome/Safari/Webkit */
+  }
+</style>
+</head>
+  <body>
+    <div class="iphone-frame">
+      <div id="root"></div>
+    </div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
