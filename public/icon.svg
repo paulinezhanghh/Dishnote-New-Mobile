@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#ff6b6b" rx="100"/>
-  <path d="M256 100C170 100 100 170 100 256s70 156 156 156 156-70 156-156S342 100 256 100z" fill="#fff"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="200" fill="#ff6b6b">D</text>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#FF6B6B"/>
+  <path d="M128 280H384C384 350.692 326.692 408 256 408C185.308 408 128 350.692 128 280Z" fill="white"/>
+  <path d="M112 280H400" stroke="white" stroke-width="32" stroke-linecap="round"/>
+  <path d="M192 216C192 216 208 184 192 152" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 232C256 232 272 200 256 168" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 216C320 216 336 184 320 152" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

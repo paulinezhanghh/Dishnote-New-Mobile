@@ -19,8 +19,8 @@ export default defineConfig(({ mode }) => {
             name: 'Dishnote Recipe App',
             short_name: 'Dishnote',
             description: 'Discover and share amazing recipes',
-            theme_color: '#ffffff',
-            background_color: '#ffffff',
+            theme_color: '#FF6B6B',
+            background_color: '#FF6B6B',
             display: 'standalone',
             icons: [
               {
